@@ -1,0 +1,39 @@
+.headline{
+    text-align: center;
+}
+.headline h2{
+    margin: 10px 0;
+}
+.row {
+    display: flex;
+    flex-wrap:wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card {
+    width: 125px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+
+.product-card p:hover{
+    color: blue;
+}
+
+.product-card img{
+    max-width: 100%;
+    padding: 20px;
+}
+
+.product-card p{
+    text-align: center;
+    margin: 0;
+    font-size: 15px;
+}
+body{
+    background-color: whitesmoke;
+}
